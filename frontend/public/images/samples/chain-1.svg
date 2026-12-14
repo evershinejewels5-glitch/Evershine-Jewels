@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Daily Wear Gold Chain">
+  <defs>
+    <linearGradient id="cbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF7F1"/>
+      <stop offset="100%" stop-color="#E7DEC9"/>
+    </linearGradient>
+    <linearGradient id="cgold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5E1AE"/>
+      <stop offset="45%" stop-color="#C6A15B"/>
+      <stop offset="100%" stop-color="#9A722B"/>
+    </linearGradient>
+    <filter id="csh" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#5E4A25" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="1000" fill="url(#cbg)"/>
+  <g filter="url(#csh)">
+    <path d="M220,170 C210,490 295,690 400,690 C505,690 590,490 580,170" fill="none" stroke="url(#cgold)" stroke-width="15" stroke-linecap="round"/>
+    <path d="M250,170 C245,470 318,650 400,650 C482,650 555,470 550,170" fill="none" stroke="#FFF2CC" stroke-width="4" stroke-dasharray="10 8" stroke-linecap="round" opacity="0.8"/>
+    <path d="M285,320 C310,460 350,550 400,550 C450,550 490,460 515,320" fill="none" stroke="url(#cgold)" stroke-width="10" stroke-linecap="round"/>
+    <ellipse cx="400" cy="705" rx="18" ry="12" fill="url(#cgold)" stroke="#8F6924" stroke-width="2"/>
+  </g>
+</svg>

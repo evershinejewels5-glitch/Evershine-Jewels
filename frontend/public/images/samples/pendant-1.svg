@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Gold Pendant">
+  <defs>
+    <linearGradient id="pbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF7F1"/>
+      <stop offset="100%" stop-color="#E7DEC9"/>
+    </linearGradient>
+    <linearGradient id="pgold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6E3B4"/>
+      <stop offset="45%" stop-color="#C6A15B"/>
+      <stop offset="100%" stop-color="#906A24"/>
+    </linearGradient>
+    <filter id="psh" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#5E4A25" flood-opacity="0.20"/>
+    </filter>
+  </defs>
+  <rect width="800" height="1000" fill="url(#pbg)"/>
+  <g filter="url(#psh)">
+    <path d="M270,120 L400,415 L530,120" fill="none" stroke="url(#pgold)" stroke-width="6" stroke-linecap="round"/>
+    <ellipse cx="400" cy="435" rx="12" ry="22" fill="url(#pgold)" stroke="#7F5B1E" stroke-width="2"/>
+    <circle cx="400" cy="545" r="96" fill="url(#pgold)" stroke="#7F5B1E" stroke-width="2.5"/>
+    <circle cx="400" cy="545" r="78" fill="none" stroke="#FFF4D2" stroke-width="2"/>
+    <path d="M400,480 C418,510 434,532 434,556 C434,578 418,594 400,594 C382,594 366,578 366,556 C366,532 382,510 400,480 Z" fill="#FFF6DC" opacity="0.85"/>
+    <circle cx="400" cy="552" r="14" fill="url(#pgold)"/>
+    <circle cx="400" cy="656" r="11" fill="url(#pgold)"/>
+  </g>
+</svg>

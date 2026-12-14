@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Classic Gold Ring">
+  <defs>
+    <linearGradient id="rbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF7F1"/>
+      <stop offset="100%" stop-color="#E7DEC9"/>
+    </linearGradient>
+    <linearGradient id="rgold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5E1AE"/>
+      <stop offset="40%" stop-color="#C6A15B"/>
+      <stop offset="75%" stop-color="#9A722B"/>
+      <stop offset="100%" stop-color="#E8CC88"/>
+    </linearGradient>
+    <filter id="rsh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="22" stdDeviation="16" flood-color="#5E4A25" flood-opacity="0.20"/>
+    </filter>
+  </defs>
+  <rect width="800" height="1000" fill="url(#rbg)"/>
+  <ellipse cx="400" cy="705" rx="185" ry="30" fill="#D0C2A6" opacity="0.5"/>
+  <rect x="210" y="695" width="380" height="130" rx="10" fill="#EDE3D0" stroke="#DFD2B8"/>
+  <g filter="url(#rsh)" transform="translate(400,490)">
+    <ellipse cx="0" cy="0" rx="145" ry="165" fill="none" stroke="url(#rgold)" stroke-width="34"/>
+    <ellipse cx="0" cy="0" rx="128" ry="148" fill="none" stroke="#FFF4D1" stroke-width="2" opacity="0.7"/>
+    <ellipse cx="0" cy="0" rx="162" ry="182" fill="none" stroke="#9B742E" stroke-width="1.5" opacity="0.5"/>
+    <polygon points="0,-196 34,-162 0,-128 -34,-162" fill="#FFF9E8" stroke="url(#rgold)" stroke-width="5"/>
+    <polygon points="0,-184 20,-162 0,-140 -20,-162" fill="#F0DFB3" opacity="0.75"/>
+  </g>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Traditional Gold Necklace Detail">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7F2E8"/>
+      <stop offset="100%" stop-color="#E5DAC5"/>
+    </linearGradient>
+    <linearGradient id="gold2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6E3B4"/>
+      <stop offset="45%" stop-color="#C6A15B"/>
+      <stop offset="100%" stop-color="#8D6826"/>
+    </linearGradient>
+    <filter id="sh2" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#5B4824" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg2)"/>
+  <rect x="70" y="160" width="660" height="680" rx="18" fill="#EFE7D6" opacity="0.55"/>
+  <g filter="url(#sh2)" transform="translate(400,480)">
+    <path d="M-230,-290 C-170,-120 -95,-45 0,-45 C95,-45 170,-120 230,-290" fill="none" stroke="url(#gold2)" stroke-width="26" stroke-linecap="round"/>
+    <circle cx="0" cy="40" r="135" fill="url(#gold2)" stroke="#7F5C1E" stroke-width="3"/>
+    <circle cx="0" cy="40" r="108" fill="none" stroke="#FFF1C7" stroke-width="2.5" stroke-dasharray="8 8"/>
+    <circle cx="0" cy="40" r="76" fill="none" stroke="#7F5C1E" stroke-width="2"/>
+    <circle cx="0" cy="40" r="42" fill="url(#gold2)" stroke="#FFF2CC" stroke-width="2"/>
+    <circle cx="0" cy="40" r="16" fill="#FAF2DC"/>
+    <circle cx="-80" cy="182" r="14" fill="url(#gold2)"/>
+    <circle cx="-42" cy="204" r="16" fill="url(#gold2)"/>
+    <circle cx="0" cy="215" r="19" fill="url(#gold2)"/>
+    <circle cx="42" cy="204" r="16" fill="url(#gold2)"/>
+    <circle cx="80" cy="182" r="14" fill="url(#gold2)"/>
+  </g>
+</svg>

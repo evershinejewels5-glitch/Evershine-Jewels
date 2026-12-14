@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Traditional Gold Necklace">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF7F1"/>
+      <stop offset="55%" stop-color="#F2ECE0"/>
+      <stop offset="100%" stop-color="#E8DFCE"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#FFFDF8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#EFE7D6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F3DFAA"/>
+      <stop offset="35%" stop-color="#D4AF62"/>
+      <stop offset="70%" stop-color="#B88E3F"/>
+      <stop offset="100%" stop-color="#E7CA85"/>
+    </linearGradient>
+    <linearGradient id="goldDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9A722C"/>
+      <stop offset="100%" stop-color="#C6A15B"/>
+    </linearGradient>
+    <filter id="softShadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#6B5630" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect width="800" height="1000" fill="url(#glow)"/>
+  <ellipse cx="400" cy="790" rx="220" ry="34" fill="#D9CEB8" opacity="0.45"/>
+  <path d="M250,900 L550,900 L520,760 C495,705 460,680 400,680 C340,680 305,705 280,760 Z" fill="#EFE7D8" stroke="#E2D6BE" stroke-width="1.5"/>
+  <path d="M210,165 C210,410 300,535 400,535 C500,535 590,410 590,165" fill="none" stroke="url(#gold)" stroke-width="18" stroke-linecap="round" filter="url(#softShadow)"/>
+  <path d="M236,180 C240,395 316,502 400,502 C484,502 560,395 564,180" fill="none" stroke="url(#goldDark)" stroke-width="5" stroke-dasharray="6 10" stroke-linecap="round"/>
+  <g filter="url(#softShadow)">
+    <circle cx="242" cy="315" r="11" fill="url(#gold)"/>
+    <circle cx="268" cy="390" r="12" fill="url(#gold)"/>
+    <circle cx="306" cy="452" r="14" fill="url(#gold)"/>
+    <circle cx="352" cy="495" r="15" fill="url(#gold)"/>
+    <circle cx="448" cy="495" r="15" fill="url(#gold)"/>
+    <circle cx="494" cy="452" r="14" fill="url(#gold)"/>
+    <circle cx="532" cy="390" r="12" fill="url(#gold)"/>
+    <circle cx="558" cy="315" r="11" fill="url(#gold)"/>
+    <circle cx="400" cy="568" r="56" fill="url(#gold)" stroke="#8F6924" stroke-width="2"/>
+    <circle cx="400" cy="568" r="40" fill="none" stroke="#FFF4D2" stroke-width="2"/>
+    <circle cx="400" cy="568" r="24" fill="url(#goldDark)"/>
+    <circle cx="400" cy="568" r="10" fill="#FFF7DF"/>
+    <circle cx="352" cy="618" r="7" fill="url(#gold)"/>
+    <circle cx="375" cy="634" r="8" fill="url(#gold)"/>
+    <circle cx="400" cy="642" r="10" fill="url(#gold)"/>
+    <circle cx="425" cy="634" r="8" fill="url(#gold)"/>
+    <circle cx="448" cy="618" r="7" fill="url(#gold)"/>
+  </g>
+</svg>
